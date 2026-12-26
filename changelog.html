@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TimeMark — Changelog</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F4F5F7;
+      --surface: #FFFFFF;
+      --ink: #111318;
+      --muted: #525B6B;
+      --line: #DFE3EA;
+      --accent: #C82333;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F1115;
+        --surface: #171A21;
+        --ink: #F1F3F5;
+        --muted: #9BA5B5;
+        --line: #282E3A;
+        --accent: #F0525E;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 18px 64px;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 36px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+    nav { margin-bottom: 14px; font-size: 13.5px; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; margin-right: 14px; }
+    h1 { margin: 0 0 18px; font-size: 26px; letter-spacing: -0.02em; }
+    h2 { margin: 22px 0 8px; font-size: 18px; }
+    .date { color: var(--muted); font-size: 13px; font-weight: 400; margin-left: 8px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 560px) { main { padding: 22px 18px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="./">TimeMark</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <h1>Changelog</h1>
+
+    <h2>v1.1.0 <span class="date">December 27, 2026</span></h2>
+    <ul>
+      <li>Video-first popup listing all bookmarked videos with thumbnails, counts, relative times, color indicators, instant search, sorting, and in-popup detail drill-down.</li>
+      <li>16 locally bundled SVG icons, 10 curated colors plus custom color picker, and multiple reusable tags with autocomplete.</li>
+      <li>Unified bookmark editor across Popup, Dashboard, and YouTube overlay with reliable <code>Escape</code> closing.</li>
+      <li>Configurable Quick Capture Behavior: choose whether <code>H</code> saves immediately (animated checkmark toast with Edit and Undo) or opens the editor immediately.</li>
+      <li>Responsive master-detail Dashboard with Grid/List toggle, global search, Favorites, Tag navigation, and JSON import/export (compatible with v1.0.0 backups).</li>
+      <li>Clear notice on non-seekable live streams without DVR instead of saving an unseekable timestamp.</li>
+    </ul>
+
+    <h2>v1.0.0 <span class="date">December 26, 2026</span></h2>
+    <ul>
+      <li>Initial release with YouTube timestamping, timeline markers, popup, library, JSON import/export, and optional Chrome sync.</li>
+    </ul>
+
+    <footer>
+      Copyright &copy; 2026 iamgokuld. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>

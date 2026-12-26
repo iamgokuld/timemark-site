@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TimeMark — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F4F5F7;
+      --surface: #FFFFFF;
+      --ink: #111318;
+      --muted: #525B6B;
+      --line: #DFE3EA;
+      --accent: #C82333;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F1115;
+        --surface: #171A21;
+        --ink: #F1F3F5;
+        --muted: #9BA5B5;
+        --line: #282E3A;
+        --accent: #F0525E;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 18px 64px;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 36px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+    nav { margin-bottom: 14px; font-size: 13.5px; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; margin-right: 14px; }
+    h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -0.02em; }
+    .updated { margin: 0 0 22px; color: var(--muted); font-size: 13.5px; }
+    h2 { margin: 24px 0 8px; font-size: 17px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 8px; }
+    code {
+      font: 13px/1.3 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      padding: 1px 5px;
+      border-radius: 4px;
+      border: 1px solid var(--line);
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 560px) { main { padding: 22px 18px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="./">TimeMark</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: December 27, 2026</p>
+
+    <p>TimeMark does not collect, sell, rent, or transmit browsing history, credentials, analytics, telemetry, or personal information to the developer or any third party.</p>
+
+    <h2>How TimeMark stores data</h2>
+    <ul>
+      <li><strong>Local storage by default:</strong> All saved video metadata (video ID, title, channel name, duration), timestamps, notes, icons, colors, tags, and extension settings are stored locally inside your browser using <code>chrome.storage.local</code>.</li>
+      <li><strong>Optional Chrome profile sync:</strong> Sync is <strong>off</strong> by default. If you explicitly enable <em>Sync bookmarks across Chrome profiles</em> in Settings, TimeMark mirrors your saved data to <code>chrome.storage.sync</code> using your browser's built-in profile synchronization. If your data exceeds safe browser sync limits (7,500 bytes per item / 96,000 bytes total), sync is skipped automatically and all data remains safely stored locally on your device.</li>
+    </ul>
+
+    <h2>Network requests</h2>
+    <ul>
+      <li><strong>YouTube thumbnails:</strong> When you open the TimeMark popup or dashboard, video thumbnails are requested directly from YouTube's image host (<code>https://i.ytimg.com/vi/&lt;videoId&gt;/mqdefault.jpg</code>) by your browser so you can visually recognize your saved videos. No other external requests are made.</li>
+      <li><strong>No remote code or external servers:</strong> TimeMark contains zero remote scripts, zero tracking pixels, and contacts no developer-operated servers.</li>
+    </ul>
+
+    <h2>Permissions explained</h2>
+    <ul>
+      <li><code>storage</code>: Persist your bookmarks, tags, icons, colors, and preferences locally (and optionally sync via your browser profile if enabled).</li>
+      <li><code>activeTab</code>: Detect the currently active YouTube tab when you click the TimeMark toolbar icon so you can capture a timestamp or seek the active player.</li>
+      <li><strong>Content script host access</strong> (<code>https://www.youtube.com/*</code>, <code>https://m.youtube.com/*</code>): Inject timeline markers, tooltips, keyboard shortcuts, and the bookmark editor directly inside YouTube video pages.</li>
+    </ul>
+
+    <h2>Data control &amp; deletion</h2>
+    <p>You can export all your data as JSON, delete individual bookmarks or tags, or remove all TimeMark data at any time by clearing extension storage or uninstalling the extension.</p>
+
+    <footer>
+      Copyright &copy; 2026 iamgokuld. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>

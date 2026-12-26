@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TimeMark — Save the moment, not just the video</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F4F5F7;
+      --surface: #FFFFFF;
+      --ink: #111318;
+      --muted: #525B6B;
+      --line: #DFE3EA;
+      --accent: #C82333;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F1115;
+        --surface: #171A21;
+        --ink: #F1F3F5;
+        --muted: #9BA5B5;
+        --line: #282E3A;
+        --accent: #F0525E;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 18px 64px;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 36px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+    .tag { font-weight: 700; font-size: 13px; color: var(--accent); margin-bottom: 8px; }
+    h1 { margin: 0 0 10px; font-size: 30px; letter-spacing: -0.02em; line-height: 1.2; }
+    p.lead { margin: 0 0 22px; color: var(--muted); font-size: 16px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    a.btn {
+      display: inline-block;
+      padding: 8px 15px;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+    a.btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    h2 { margin: 22px 0 8px; font-size: 17px; }
+    ul { margin: 8px 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 560px) { main { padding: 22px 18px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">TimeMark for YouTube</div>
+    <h1>Save the moment, not just the video.</h1>
+    <p class="lead">A fast, private Chrome extension for saving, color-coding, and tagging exact timestamps in YouTube videos, Shorts, and seekable streams.</p>
+    <div class="links">
+      <a class="btn primary" href="privacy.html">Privacy Policy</a>
+      <a class="btn" href="changelog.html">Changelog</a>
+      <a class="btn" href="support.html">Support</a>
+    </div>
+    <h2>Key features</h2>
+    <ul>
+      <li>Press <strong>H</strong> while watching YouTube to save a timestamp without pausing playback.</li>
+      <li>Choose instant save (with Edit &amp; Undo toast) or immediate editor mode in Settings.</li>
+      <li>Customize bookmarks with 16 local SVG icons, 10 curated colors, custom hex colors, notes, and reusable tags.</li>
+      <li>Browse every saved video in a clean video-first popup or full Grid/List dashboard.</li>
+      <li>Local-first storage with zero analytics, zero tracking, and zero external servers.</li>
+    </ul>
+    <footer>
+      Copyright &copy; 2026 iamgokuld. All rights reserved. TimeMark is proprietary software.
+    </footer>
+  </main>
+</body>
+</html>

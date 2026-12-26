@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TimeMark — Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F4F5F7;
+      --surface: #FFFFFF;
+      --ink: #111318;
+      --muted: #525B6B;
+      --line: #DFE3EA;
+      --accent: #C82333;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F1115;
+        --surface: #171A21;
+        --ink: #F1F3F5;
+        --muted: #9BA5B5;
+        --line: #282E3A;
+        --accent: #F0525E;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 18px 64px;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 36px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+    nav { margin-bottom: 14px; font-size: 13.5px; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; margin-right: 14px; }
+    h1 { margin: 0 0 12px; font-size: 26px; letter-spacing: -0.02em; }
+    h2 { margin: 22px 0 8px; font-size: 17px; }
+    p, li { color: var(--ink); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    a { color: var(--accent); }
+    @media (max-width: 560px) { main { padding: 22px 18px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="./">TimeMark</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="changelog.html">Changelog</a>
+    </nav>
+    <h1>Support</h1>
+    <p>TimeMark stores all bookmarks locally in your browser with no account required.</p>
+
+    <h2>Common questions</h2>
+    <ul>
+      <li><strong>Pressing H does nothing:</strong> Make sure your cursor is not inside a search box or comment field. Shortcuts can also be customized in TimeMark Settings.</li>
+      <li><strong>Non-seekable live streams:</strong> Live broadcasts without DVR cannot be revisited by timestamp. TimeMark displays a notice instead of saving a broken bookmark.</li>
+      <li><strong>Backing up your bookmarks:</strong> Open the TimeMark Dashboard and click <strong>Export JSON</strong>. You can re-import backups on any device with <strong>Import JSON</strong>.</li>
+      <li><strong>Sync limit notice:</strong> Chrome's built-in sync caps each item around 8 KB. If your library exceeds 7,500 bytes, TimeMark automatically keeps everything safely in local storage.</li>
+    </ul>
+
+    <h2>Report an issue or send feedback</h2>
+    <p>Open an issue at <a href="https://github.com/iamgokuld/timemark-site/issues">github.com/iamgokuld/timemark-site/issues</a> with your browser version, TimeMark version, and steps to reproduce.</p>
+
+    <footer>
+      Copyright &copy; 2026 iamgokuld. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
